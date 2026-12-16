@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kt09090909.github.io/follow-up-texts/sitemap.xml
